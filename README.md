@@ -57,10 +57,11 @@ FaCD is especially valuable whenever a decision, claim, or plan must remain defe
 ## How to Install and Use with AI
 
 ### Quick Install
-1. Copy the **entire** contents of [`01.01_FaCD-Factored_Context_and_Discernment-Skill_Package.md`](01.01_FaCD-Factored_Context_and_Discernment-Skill_Package.md).
-2. Paste it into your AI as a system prompt, custom instructions, project knowledge, or skill upload.
+1. Choose the version that fits your needs (see Files below).
+2. Copy the **entire** contents of the chosen skill file.
+3. Paste it into your AI as a system prompt, custom instructions, project knowledge, or skill upload.
 
-The package includes a complete teaching of the Language Core, so nothing else is required to run FaCD.
+The packages include a complete teaching of the Language Core, so nothing else is required to run FaCD.
 
 ### Activation Notes
 - Loading the package does not force every response into FaCD form.
@@ -85,7 +86,9 @@ If you also load Semantic Shorthand, the two skills share notation with no trans
 
 | File | What it contains | Best for |
 |------|------------------|----------|
-| [`01.01_FaCD-Factored_Context_and_Discernment-Skill_Package.md`](01.01_FaCD-Factored_Context_and_Discernment-Skill_Package.md) | Full FaCD skill package: skill prompt, philosophy and axioms, complete Language Core teaching, phases, gates, Working, Synthesis, Clarity, and practice guidance. Fully standalone. | Running FaCD passes and learning the system end-to-end. This is the file most users should install. |
+| [`FaCD.md`](FaCD.md) | **FaCD (v1.03)** — the theoretical basis of the skill. Full Factored Context Theory (FaCT) / FaCT Calculus document: axioms, philosophy, the origin of the algebraic approach to semantic discernment, attribution, and the foundational framework that the operational skill packages implement. | Understanding the theory and rationale behind FaCD before or alongside using the skill packages. The conceptual foundation. |
+| [`FaCD_FULL_Skill.md`](FaCD_FULL_Skill.md) | **FaCD FULL Skill (v1.02 / 01.02.2)** — complete operational skill package. Includes skill prompt, philosophy and axioms, full Language Core teaching, phases, gates, Working, Synthesis, Clarity, Game frame, State chain, advanced techniques, and practice guidance. Fully standalone. | Running full FaCD passes with all capabilities, learning the system end-to-end, or when advanced features (Game frame, chooser, etc.) are needed. Recommended default for most users. |
+| [`FaCD_BASIC.md`](FaCD_BASIC.md) | **FaCD BASIC (v01.01.1)** — core subset of the FULL skill. Same Language Core, Hard Rules, Soft Rules, flow, pairings, and methods. No new glyphs. Lighter teaching document focused on essential factoring, bridging, tagging, and Synthesis. | Quick setup, first FaCD use, lighter token cost, or when the full advanced features are not required. Subset of FaCD FULL Skill. |
 | [`Semantic_Shorthand_Language_and_Grammar.md`](Semantic_Shorthand_Language_and_Grammar.md) | Language Core reference only: notation, symbols, syntax, Hard/Soft Rules, Special Sets, Math Mode, Absolute/Invariant, compression, and glossary. Shared with Semantic Shorthand. | Quick lookup of shared notation when you already know FaCD or want a lighter reference. |
 | [`FaCD_Solutions_Library.md`](FaCD_Solutions_Library.md) | Curated collection of real problems worked with FaCD. Currently empty; structured for community contributions via pull request. Each entry shows problem, domain, outcome tag + Clarity, key factors/bridges, and contributor. | Seeing worked examples and adding your own after review. |
 
