@@ -1,6 +1,6 @@
 # FaCD
 
-**Basis of the skill (v1.03 — Factored Context Theory / FaCT Calculus)**
+**Basis of the skill (based on v1.03 — Factored Context Theory / FaCT Calculus)**
 
 This is the theoretical foundation of FaCD. Full Factored Context Theory document providing the axioms, philosophy, and origin of the algebraic approach to semantic discernment.
 
